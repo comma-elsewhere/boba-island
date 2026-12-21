@@ -6,12 +6,12 @@ const DONE := "You're well on your way to becoming a tea master,\nhere's a littl
 
 @onready var reminder: Label = %Reminder
 
-func _ready() -> void:
-	if Dynamic.tutorial_on:
-		reminder.text = POPUP
-		get_tree().get_first_node_in_group("DrinkOrders").drink_served.connect(_hide_forever)
-	else:
-		hide()
+#func _ready() -> void:
+#	if Dynamic.tutorial_on:
+#		reminder.text = POPUP
+#		get_tree().get_first_node_in_group("DrinkOrders").drink_served.connect(_hide_forever)
+#	else:
+#		hide()
 		
 func _input(event: InputEvent) -> void:
 	if Dynamic.tutorial_on:

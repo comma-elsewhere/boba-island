@@ -10,8 +10,8 @@ var minute: int
 
 const WEEKDAYS: Array[String] = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"]
 
-func _ready() -> void:
-	get_tree().get_first_node_in_group("Clock").minute_changed.connect(_update_time)
+#func _ready() -> void:
+#	get_tree().get_first_node_in_group("Clock").minute_changed.connect(_update_time)
 	
 func _process(_delta: float) -> void:
 	day_time.text = day + ", " + Kinetic.display_time(hour, minute)
