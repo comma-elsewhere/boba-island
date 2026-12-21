@@ -1,21 +1,21 @@
-[gd_scene load_steps=5 format=3 uid="uid://cx8pspulupgcp"]
+[gd_scene format=3 uid="uid://cx8pspulupgcp"]
 
 [ext_resource type="Script" uid="uid://duu67xmqn1ns6" path="res://scripts/utility/3d_tea.gd" id="1_bx6qt"]
-[ext_resource type="ArrayMesh" uid="uid://b31quy0b0g084" path="res://resources/meshes/cup.res" id="1_x43lr"]
-[ext_resource type="ArrayMesh" uid="uid://cbw0gaylcn5mg" path="res://resources/meshes/plain_tea_inside.res" id="2_gcwk4"]
+[ext_resource type="ArrayMesh" uid="uid://d1lj5t0dvemyo" path="res://resources/meshes/cup.res" id="1_x43lr"]
+[ext_resource type="ArrayMesh" uid="uid://d1aumwg5pj8e" path="res://resources/meshes/plain_tea_inside.res" id="2_gcwk4"]
 [ext_resource type="ArrayMesh" uid="uid://dje2wycygdukn" path="res://resources/meshes/plain_tea_lid.res" id="3_bx6qt"]
 
-[node name="3dPlainTea" type="Node3D"]
+[node name="3dPlainTea" type="Node3D" unique_id=912810343]
 script = ExtResource("1_bx6qt")
 
-[node name="Cup" type="MeshInstance3D" parent="."]
+[node name="Cup" type="MeshInstance3D" parent="." unique_id=928460375]
 transform = Transform3D(0.25, 0, 0, 0, 0.25, 0, 0, 0, 0.25, 0, -0.3, -0.037617147)
 mesh = ExtResource("1_x43lr")
 
-[node name="PlainTeaInside" type="MeshInstance3D" parent="."]
+[node name="PlainTeaInside" type="MeshInstance3D" parent="." unique_id=599775847]
 transform = Transform3D(0.25, 0, 0, 0, 0.25, 0, 0, 0, 0.25, 0, -0.3, -0.037617147)
 mesh = ExtResource("2_gcwk4")
 
-[node name="PlainTeaLid" type="MeshInstance3D" parent="."]
+[node name="PlainTeaLid" type="MeshInstance3D" parent="." unique_id=1797045051]
 transform = Transform3D(0.25, 0, 0, 0, 0.25, 0, 0, 0, 0.25, 0, -0.3, -0.037617147)
 mesh = ExtResource("3_bx6qt")

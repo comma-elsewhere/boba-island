@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="Item" load_steps=5 format=3 uid="uid://db3yuj54ic2xe"]
+[gd_resource type="Resource" script_class="Item" format=3 uid="uid://db3yuj54ic2xe"]
 
 [ext_resource type="Texture2D" uid="uid://b5vhbnu6s0cc8" path="res://assets/icons/Milk.png" id="1_j1m3c"]
 [ext_resource type="PackedScene" uid="uid://4ahyf2rlufib" path="res://scenes/utility/world_item.tscn" id="1_nlyrn"]

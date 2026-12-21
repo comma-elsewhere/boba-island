@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="Drink" load_steps=5 format=3 uid="uid://movqr2bvm2b7"]
+[gd_resource type="Resource" script_class="Drink" format=3 uid="uid://movqr2bvm2b7"]
 
 [ext_resource type="Texture2D" uid="uid://bghdemp1v18r8" path="res://assets/icons/PlainTeaBoba.png" id="1_bunpv"]
 [ext_resource type="PackedScene" uid="uid://4ahyf2rlufib" path="res://scenes/utility/world_item.tscn" id="1_vm0td"]

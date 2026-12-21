@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="Upgrade" load_steps=2 format=3 uid="uid://c80ie80fo50rf"]
+[gd_resource type="Resource" script_class="Upgrade" format=3 uid="uid://c80ie80fo50rf"]
 
 [ext_resource type="Script" uid="uid://beju210n5wnii" path="res://scripts/resource/other/upgrade.gd" id="1_t43dx"]
 

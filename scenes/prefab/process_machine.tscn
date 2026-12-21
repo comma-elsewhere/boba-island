@@ -1,4 +1,4 @@
-[gd_scene load_steps=18 format=3 uid="uid://516o65n4jcsn"]
+[gd_scene format=3 uid="uid://516o65n4jcsn"]
 
 [ext_resource type="Script" uid="uid://cgiwewpcymgdx" path="res://scripts/utility/process_machine.gd" id="1_un0w0"]
 [ext_resource type="Resource" uid="uid://cfoou3oklaqqf" path="res://resources/game_data/recipe_upgrade_groups/process_machine_upgrades.tres" id="2_e82m1"]
@@ -43,39 +43,39 @@ script = ExtResource("5_guwhl")
 ScaleShake = Array[ExtResource("3_hescf")]([SubResource("Resource_bbce8")])
 metadata/_custom_type_script = "uid://bn6mmvstgwt75"
 
-[node name="ProcessMachine" type="StaticBody3D" groups=["GUI_Event", "Reload"]]
+[node name="ProcessMachine" type="StaticBody3D" unique_id=2055165624 groups=["GUI_Event", "Reload"]]
 collision_layer = 11
 collision_mask = 11
 script = ExtResource("1_un0w0")
 recipe_upgrades = ExtResource("2_e82m1")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=500199201]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 0.709, 0)
 shape = SubResource("BoxShape3D_3ix07")
 
-[node name="GUI_Parent" type="CanvasLayer" parent="."]
+[node name="GUI_Parent" type="CanvasLayer" parent="." unique_id=1783446543]
 unique_name_in_owner = true
 layer = 3
 
-[node name="IconDisplay" type="StaticBody3D" parent="."]
+[node name="IconDisplay" type="StaticBody3D" parent="." unique_id=1076868897]
 unique_name_in_owner = true
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0.76526845)
 collision_layer = 8
 collision_mask = 8
 metadata/_edit_group_ = true
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="IconDisplay"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="IconDisplay" unique_id=1333338435]
 unique_name_in_owner = true
 shape = SubResource("SphereShape3D_27507")
 
-[node name="GUI_3DVisualizer" type="MeshInstance3D" parent="IconDisplay"]
+[node name="GUI_3DVisualizer" type="MeshInstance3D" parent="IconDisplay" unique_id=1371223485]
 mesh = SubResource("QuadMesh_ok6gk")
 skeleton = NodePath("../..")
 
-[node name="SubViewport" type="SubViewport" parent="."]
+[node name="SubViewport" type="SubViewport" parent="." unique_id=657209414]
 transparent_bg = true
 
-[node name="Control" type="Control" parent="SubViewport"]
+[node name="Control" type="Control" parent="SubViewport" unique_id=1446742516]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -83,7 +83,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="ItemTexture" type="TextureRect" parent="SubViewport/Control"]
+[node name="ItemTexture" type="TextureRect" parent="SubViewport/Control" unique_id=137216556]
 unique_name_in_owner = true
 layout_mode = 1
 anchors_preset = 15
@@ -95,14 +95,14 @@ texture = ExtResource("4_27507")
 expand_mode = 1
 stretch_mode = 5
 
-[node name="WaitTime" type="Timer" parent="."]
+[node name="WaitTime" type="Timer" parent="." unique_id=1108901518]
 unique_name_in_owner = true
 one_shot = true
 
-[node name="raw-processor-machine-without-pearls" parent="." instance=ExtResource("8_hescf")]
+[node name="raw-processor-machine-without-pearls" parent="." unique_id=2115699310 instance=ExtResource("8_hescf")]
 transform = Transform3D(-1.7484556e-08, 0, -0.4, 0, 0.4, 0, 0.4, 0, -1.7484556e-08, 0, -0.124, 0)
 
-[node name="ShakerComponent3D" type="Node3D" parent="raw-processor-machine-without-pearls"]
+[node name="ShakerComponent3D" type="Node3D" parent="raw-processor-machine-without-pearls" unique_id=530278659]
 unique_name_in_owner = true
 transform = Transform3D(1.0675436, 0, 0, 0, 0.947287, 0, 0, 0, 0.9956277, 1.8566945, 0.5, -2.7037315)
 script = ExtResource("2_ongrt")
@@ -110,7 +110,7 @@ intensity = 0.2
 shakerPreset = SubResource("Resource_14ru7")
 metadata/_custom_type_script = "uid://clls85kmjfpf5"
 
-[node name="Audio" type="AudioStreamPlayer3D" parent="."]
+[node name="Audio" type="AudioStreamPlayer3D" parent="." unique_id=1357312844]
 unique_name_in_owner = true
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.6715243, 0)
 stream = ExtResource("10_guwhl")

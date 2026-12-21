@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="Item" load_steps=5 format=3 uid="uid://becxnuwetlie2"]
+[gd_resource type="Resource" script_class="Item" format=3 uid="uid://becxnuwetlie2"]
 
 [ext_resource type="PackedScene" uid="uid://4ahyf2rlufib" path="res://scenes/utility/world_item.tscn" id="1_2cftb"]
 [ext_resource type="Texture2D" uid="uid://dpelvhhbtwo58" path="res://assets/icons/MatchaPowder.png" id="1_7g3cq"]

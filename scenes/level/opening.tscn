@@ -1,11 +1,11 @@
-[gd_scene load_steps=25 format=3 uid="uid://br3qekgm3368w"]
+[gd_scene format=3 uid="uid://br3qekgm3368w"]
 
 [ext_resource type="ArrayMesh" uid="uid://byino4t1ews7h" path="res://resources/meshes/gaiwan_bowl.res" id="1_026ui"]
 [ext_resource type="Script" uid="uid://ca1adlnxxltl6" path="res://scripts/utility/opening.gd" id="1_crenl"]
 [ext_resource type="Material" uid="uid://c346boiwd32lx" path="res://resources/materials/grass.material" id="1_yhdj0"]
 [ext_resource type="ArrayMesh" uid="uid://gp1x2prfo5hk" path="res://resources/meshes/gaiwan_lid.res" id="2_rirhm"]
 [ext_resource type="ArrayMesh" uid="uid://slv84ptkkpu8" path="res://resources/meshes/gaiwan_saucer.res" id="3_gkk04"]
-[ext_resource type="ArrayMesh" uid="uid://ddnrt1g6ybjxj" path="res://resources/meshes/teapot_pot.res" id="4_yhdj0"]
+[ext_resource type="ArrayMesh" uid="uid://b0ss2026xhsng" path="res://resources/meshes/teapot_pot.res" id="4_yhdj0"]
 [ext_resource type="ArrayMesh" uid="uid://d38j1mfkw3s84" path="res://resources/meshes/teapot_lid.res" id="5_cn85i"]
 [ext_resource type="ArrayMesh" uid="uid://ce63207g6mn4h" path="res://resources/meshes/strawberry_tea_inside.res" id="6_crenl"]
 [ext_resource type="ArrayMesh" uid="uid://djhtrf66bqxqs" path="res://resources/meshes/strawberry_tea_lid.res" id="7_0j5mk"]
@@ -57,93 +57,93 @@ size = Vector2(1000, 1000)
 
 [sub_resource type="WorldBoundaryShape3D" id="WorldBoundaryShape3D_o22p7"]
 
-[node name="Node3D" type="Node3D"]
+[node name="Node3D" type="Node3D" unique_id=1341395244]
 script = ExtResource("1_crenl")
 
-[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=297818006]
 environment = SubResource("Environment_v2b4k")
 
-[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1445327039]
 transform = Transform3D(-0.1804505, -0.8518088, 0.49179196, 5.5622138e-08, 0.4999999, 0.8660253, -0.98358405, 0.15627474, -0.09022528, 0, 0, 0)
 shadow_enabled = true
 
-[node name="Floor" type="MeshInstance3D" parent="."]
+[node name="Floor" type="MeshInstance3D" parent="." unique_id=1583902552]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.02696228, -1, 0)
 mesh = SubResource("CylinderMesh_t1dg5")
 
-[node name="GaiwanBowl" type="MeshInstance3D" parent="."]
+[node name="GaiwanBowl" type="MeshInstance3D" parent="." unique_id=245050337]
 transform = Transform3D(-0.3567443, 0, -0.18092406, 0, 0.39999998, 0, 0.18092406, 0, -0.3567443, -0.85662115, -0.21271625, -0.29769993)
 mesh = ExtResource("1_026ui")
 
-[node name="GaiwanLid" type="MeshInstance3D" parent="."]
+[node name="GaiwanLid" type="MeshInstance3D" parent="." unique_id=1098682181]
 transform = Transform3D(-0.34188503, -0.10188789, -0.18092407, -0.114241906, 0.38333902, -5.3120157e-09, 0.17338812, 0.05167276, -0.3567443, -1.0844704, -0.7906629, -0.23785222)
 mesh = ExtResource("2_rirhm")
 
-[node name="GaiwanSaucer" type="MeshInstance3D" parent="."]
+[node name="GaiwanSaucer" type="MeshInstance3D" parent="." unique_id=875099578]
 transform = Transform3D(-0.3567443, 0, -0.18092406, 0, 0.39999998, 0, 0.18092406, 0, -0.3567443, -0.85662115, -0.0321081, -0.29769993)
 mesh = ExtResource("3_gkk04")
 
-[node name="TeapotPot" type="MeshInstance3D" parent="."]
+[node name="TeapotPot" type="MeshInstance3D" parent="." unique_id=227960441]
 transform = Transform3D(0.35174647, 0, -0.19045845, 0, 0.39999998, 0, 0.19045845, 0, 0.35174647, 1.0608673, -0.21271646, -0.38946533)
 mesh = ExtResource("4_yhdj0")
 
-[node name="TeapotLid" type="MeshInstance3D" parent="."]
+[node name="TeapotLid" type="MeshInstance3D" parent="." unique_id=1751021942]
 transform = Transform3D(0.35174647, 0, -0.19045845, 0, 0.39999998, 0, 0.19045845, 0, 0.35174647, 1.0608673, -0.6542034, -0.38946533)
 mesh = ExtResource("5_cn85i")
 
-[node name="StrawberryTeaInside" type="MeshInstance3D" parent="."]
+[node name="StrawberryTeaInside" type="MeshInstance3D" parent="." unique_id=1849513627]
 transform = Transform3D(0.6, 0, 0, 0, 0.6, 0, 0, 0, 0.6, -0.22097397, -0.30502737, 0)
 mesh = ExtResource("6_crenl")
 
-[node name="StrawberryTeaLid" type="MeshInstance3D" parent="."]
+[node name="StrawberryTeaLid" type="MeshInstance3D" parent="." unique_id=1859784531]
 transform = Transform3D(0.6, 0, 0, 0, 0.6, 0, 0, 0, 0.6, -0.22097397, -0.30502737, 0)
 mesh = ExtResource("7_0j5mk")
 
-[node name="Cup" type="MeshInstance3D" parent="."]
+[node name="Cup" type="MeshInstance3D" parent="." unique_id=1079082684]
 transform = Transform3D(0.6, 0, 0, 0, 0.6, 0, 0, 0, 0.6, -0.22097397, -0.30502737, 0)
 mesh = ExtResource("8_o22p7")
 
-[node name="CropStrawberry" type="MeshInstance3D" parent="."]
+[node name="CropStrawberry" type="MeshInstance3D" parent="." unique_id=985706126]
 transform = Transform3D(0.04201807, 0.09074403, 0, -0.09074403, 0.04201807, 0, 0, 0, 0.099999994, 0.55628204, 0.08078796, -0.09399414)
 mesh = ExtResource("9_f42go")
 
-[node name="CropStrawberry2" type="MeshInstance3D" parent="."]
+[node name="CropStrawberry2" type="MeshInstance3D" parent="." unique_id=1265250824]
 transform = Transform3D(-0.021980504, -0.09300589, -0.029440816, -0.055641215, 0.036741044, -0.074526176, 0.0801306, 0, -0.059825476, 0.17874908, 0.08078793, -0.12854004)
 mesh = ExtResource("9_f42go")
 
-[node name="CropStrawberry3" type="MeshInstance3D" parent="."]
+[node name="CropStrawberry3" type="MeshInstance3D" parent="." unique_id=1369259427]
 transform = Transform3D(0.07724831, 0.055109836, -0.031553194, 0.008019407, 0.040823787, 0.09093464, 0.06299515, -0.07277586, 0.027116207, 0.42975616, 0.08406529, -0.29992676)
 mesh = ExtResource("9_f42go")
 
-[node name="PureeStrawberry" type="MeshInstance3D" parent="."]
+[node name="PureeStrawberry" type="MeshInstance3D" parent="." unique_id=1172043019]
 transform = Transform3D(0.06523144, 0, 0.24133971, 0, 0.25, 0, -0.24133971, 0, 0.06523144, 0.082307816, -0.22475708, -0.67352295)
 mesh = ExtResource("10_nhids")
 
-[node name="Boba" type="MeshInstance3D" parent="."]
+[node name="Boba" type="MeshInstance3D" parent="." unique_id=1911931185]
 transform = Transform3D(0.025, 0, 0, 0, 0.025, 0, 0, 0, 0.025, -0.9720937, -0.2988739, 0.31608868)
 mesh = ExtResource("11_bdx2q")
 
-[node name="Ocean" type="StaticBody3D" parent="."]
+[node name="Ocean" type="StaticBody3D" parent="." unique_id=2018425413]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 0)
 metadata/_edit_group_ = true
 metadata/_edit_lock_ = true
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="Ocean"]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Ocean" unique_id=474059086]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -2.3972168, 0)
 material_override = SubResource("ShaderMaterial_cn85i")
 cast_shadow = 0
 mesh = SubResource("PlaneMesh_0j5mk")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Ocean"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Ocean" unique_id=2135596286]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -5, 0)
 shape = SubResource("WorldBoundaryShape3D_o22p7")
 
-[node name="Camera3D" type="Camera3D" parent="."]
+[node name="Camera3D" type="Camera3D" parent="." unique_id=343903719]
 transform = Transform3D(1, 0, 0, 0, 0.65558475, 0.7551217, 0, -0.7551217, 0.65558475, 0, 1.7659912, 1.5483398)
 fov = 60.0
 near = 0.001
 
-[node name="CanvasLayer" type="CanvasLayer" parent="Camera3D"]
+[node name="CanvasLayer" type="CanvasLayer" parent="Camera3D" unique_id=717064666]
 
-[node name="MainMenu" parent="Camera3D/CanvasLayer" instance=ExtResource("15_cn85i")]
+[node name="MainMenu" parent="Camera3D/CanvasLayer" unique_id=2136773074 instance=ExtResource("15_cn85i")]
 unique_name_in_owner = true

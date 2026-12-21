@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="Drink" load_steps=5 format=3 uid="uid://p4nn0yctaadq"]
+[gd_resource type="Resource" script_class="Drink" format=3 uid="uid://p4nn0yctaadq"]
 
 [ext_resource type="PackedScene" uid="uid://4ahyf2rlufib" path="res://scenes/utility/world_item.tscn" id="1_5xjn4"]
 [ext_resource type="Texture2D" uid="uid://c2pcsls3uk2gw" path="res://assets/icons/MilkTea.png" id="1_450sl"]

@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="DrinkRecipe" load_steps=8 format=3 uid="uid://dcsnce6d4r5ml"]
+[gd_resource type="Resource" script_class="DrinkRecipe" format=3 uid="uid://dcsnce6d4r5ml"]
 
 [ext_resource type="Script" uid="uid://bln87ln83cftx" path="res://scripts/resource/items_and_recipes/item.gd" id="1_ab3km"]
 [ext_resource type="Script" uid="uid://ca0n2j172o6jl" path="res://scripts/resource/items_and_recipes/drink_recipe.gd" id="2_3qfj0"]

@@ -1,9 +1,9 @@
-[gd_scene load_steps=2 format=3 uid="uid://ce6jji1oedc7f"]
+[gd_scene format=3 uid="uid://ce6jji1oedc7f"]
 
-[ext_resource type="ArrayMesh" uid="uid://ckcfm4npa5hor" path="res://resources/meshes/mutant_taro.res" id="1_g8h4l"]
+[ext_resource type="ArrayMesh" uid="uid://de8hi7p88l3m" path="res://resources/meshes/mutant_taro.res" id="1_g8h4l"]
 
-[node name="Taro" type="Node3D"]
+[node name="Taro" type="Node3D" unique_id=460479693]
 
-[node name="MutantTaro" type="MeshInstance3D" parent="."]
+[node name="MutantTaro" type="MeshInstance3D" parent="." unique_id=929207427]
 transform = Transform3D(0.5, 0, 0, 0, 0.5, 0, 0, 0, 0.5, 0, -0.1, 0)
 mesh = ExtResource("1_g8h4l")

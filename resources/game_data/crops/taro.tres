@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="Crop" load_steps=11 format=3 uid="uid://ondr30glbdiq"]
+[gd_resource type="Resource" script_class="Crop" format=3 uid="uid://ondr30glbdiq"]
 
 [ext_resource type="PackedScene" uid="uid://bhkqowqmtstqe" path="res://scenes/prefab/crops/taro_1.tscn" id="1_qyvtu"]
 [ext_resource type="Script" uid="uid://c0v8vbpbe4egw" path="res://scripts/resource/items_and_recipes/crop.gd" id="1_yffod"]

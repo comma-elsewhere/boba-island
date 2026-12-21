@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="Crop" load_steps=11 format=3 uid="uid://yxg8m560ssfp"]
+[gd_resource type="Resource" script_class="Crop" format=3 uid="uid://yxg8m560ssfp"]
 
 [ext_resource type="PackedScene" uid="uid://23aa8ktejy4y" path="res://scenes/prefab/crops/sugarcane_1.tscn" id="1_q7bdb"]
 [ext_resource type="Script" uid="uid://c0v8vbpbe4egw" path="res://scripts/resource/items_and_recipes/crop.gd" id="1_tsr8t"]

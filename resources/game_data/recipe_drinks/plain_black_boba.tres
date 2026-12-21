@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="DrinkRecipe" load_steps=7 format=3 uid="uid://dx5pcg7q8tanu"]
+[gd_resource type="Resource" script_class="DrinkRecipe" format=3 uid="uid://dx5pcg7q8tanu"]
 
 [ext_resource type="Script" uid="uid://bln87ln83cftx" path="res://scripts/resource/items_and_recipes/item.gd" id="1_ndq05"]
 [ext_resource type="Resource" uid="uid://8ro3okhrpfwh" path="res://resources/game_data/ingredients/boba.tres" id="2_ue05v"]

@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="Seed" load_steps=7 format=3 uid="uid://chedclappraxa"]
+[gd_resource type="Resource" script_class="Seed" format=3 uid="uid://chedclappraxa"]
 
 [ext_resource type="PackedScene" uid="uid://ddadbc6h0js3d" path="res://scenes/utility/crop.tscn" id="1_pjx31"]
 [ext_resource type="Resource" uid="uid://ondr30glbdiq" path="res://resources/game_data/crops/taro.tres" id="1_vatqn"]

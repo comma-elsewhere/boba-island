@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="DrinkRecipe" load_steps=7 format=3 uid="uid://b23vr0j8htp8y"]
+[gd_resource type="Resource" script_class="DrinkRecipe" format=3 uid="uid://b23vr0j8htp8y"]
 
 [ext_resource type="Script" uid="uid://bln87ln83cftx" path="res://scripts/resource/items_and_recipes/item.gd" id="1_rrvrj"]
 [ext_resource type="Resource" uid="uid://p4nn0yctaadq" path="res://resources/game_data/drinks/milk_black.tres" id="2_cxy1u"]

@@ -1,9 +1,9 @@
-[gd_scene load_steps=2 format=3 uid="uid://b54u1s3qihrqy"]
+[gd_scene format=3 uid="uid://b54u1s3qihrqy"]
 
-[ext_resource type="ArrayMesh" uid="uid://bjqgta4ri732n" path="res://resources/meshes/mutant_strawberry.res" id="1_3hunh"]
+[ext_resource type="ArrayMesh" uid="uid://0ebjhqp2ag83" path="res://resources/meshes/mutant_strawberry.res" id="1_3hunh"]
 
-[node name="Taro" type="Node3D"]
+[node name="Taro" type="Node3D" unique_id=418776846]
 
-[node name="MutantStrawberry" type="MeshInstance3D" parent="."]
+[node name="MutantStrawberry" type="MeshInstance3D" parent="." unique_id=1690590805]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.02, 0)
 mesh = ExtResource("1_3hunh")

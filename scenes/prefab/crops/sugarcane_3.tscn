@@ -1,9 +1,9 @@
-[gd_scene load_steps=2 format=3 uid="uid://d212m532qtlld"]
+[gd_scene format=3 uid="uid://d212m532qtlld"]
 
 [ext_resource type="ArrayMesh" uid="uid://bx3jy8owb70ha" path="res://resources/meshes/sugarcane_bloom.res" id="1_tvjck"]
 
-[node name="Sugarcane1" type="Node3D"]
+[node name="Sugarcane1" type="Node3D" unique_id=1027140156]
 
-[node name="SugarcaneBloom" type="MeshInstance3D" parent="."]
+[node name="SugarcaneBloom" type="MeshInstance3D" parent="." unique_id=428301975]
 transform = Transform3D(0.25, 0, 0, 0, 0.25, 0, 0, 0, 0.25, 0, -0.75, 0)
 mesh = ExtResource("1_tvjck")

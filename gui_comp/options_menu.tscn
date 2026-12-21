@@ -1,8 +1,8 @@
-[gd_scene load_steps=2 format=3 uid="uid://cuu8oj5rbrit0"]
+[gd_scene format=3 uid="uid://cuu8oj5rbrit0"]
 
 [ext_resource type="Script" uid="uid://dhy147lwx4hln" path="res://gui_comp/script/options_menu.gd" id="1_dwvoq"]
 
-[node name="OptionsMenu" type="MarginContainer"]
+[node name="OptionsMenu" type="MarginContainer" unique_id=395211949]
 anchors_preset = 8
 anchor_left = 0.5
 anchor_top = 0.5
@@ -12,19 +12,19 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_dwvoq")
 
-[node name="VBoxContainer" type="VBoxContainer" parent="."]
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1699279416]
 layout_mode = 2
 theme_override_constants/separation = 15
 
-[node name="MouseSensitivity" type="HBoxContainer" parent="VBoxContainer"]
+[node name="MouseSensitivity" type="HBoxContainer" parent="VBoxContainer" unique_id=2062416110]
 layout_mode = 2
 
-[node name="Label" type="Label" parent="VBoxContainer/MouseSensitivity"]
+[node name="Label" type="Label" parent="VBoxContainer/MouseSensitivity" unique_id=741994693]
 custom_minimum_size = Vector2(150, 0)
 layout_mode = 2
 text = "Mouse Sensitivity"
 
-[node name="SensitivityButton" type="HSlider" parent="VBoxContainer/MouseSensitivity"]
+[node name="SensitivityButton" type="HSlider" parent="VBoxContainer/MouseSensitivity" unique_id=1119246088]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(100, 0)
 layout_mode = 2
@@ -33,43 +33,43 @@ max_value = 0.01
 step = 0.001
 value = 0.001
 
-[node name="Volume" type="HBoxContainer" parent="VBoxContainer"]
+[node name="Volume" type="HBoxContainer" parent="VBoxContainer" unique_id=283034770]
 layout_mode = 2
 
-[node name="Label" type="Label" parent="VBoxContainer/Volume"]
+[node name="Label" type="Label" parent="VBoxContainer/Volume" unique_id=386797451]
 custom_minimum_size = Vector2(150, 0)
 layout_mode = 2
 text = "Game Volume"
 
-[node name="VolumeSlider" type="HSlider" parent="VBoxContainer/Volume"]
+[node name="VolumeSlider" type="HSlider" parent="VBoxContainer/Volume" unique_id=1085916048]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(100, 0)
 layout_mode = 2
 max_value = 2.0
 step = 0.01
 
-[node name="Mute" type="HBoxContainer" parent="VBoxContainer"]
+[node name="Mute" type="HBoxContainer" parent="VBoxContainer" unique_id=1956647615]
 layout_mode = 2
 
-[node name="Label" type="Label" parent="VBoxContainer/Mute"]
+[node name="Label" type="Label" parent="VBoxContainer/Mute" unique_id=126375872]
 custom_minimum_size = Vector2(150, 0)
 layout_mode = 2
 text = "Mute Game"
 
-[node name="MuteButton" type="CheckButton" parent="VBoxContainer/Mute"]
+[node name="MuteButton" type="CheckButton" parent="VBoxContainer/Mute" unique_id=137218054]
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 2
 
-[node name="Resolution" type="HBoxContainer" parent="VBoxContainer"]
+[node name="Resolution" type="HBoxContainer" parent="VBoxContainer" unique_id=1866092713]
 layout_mode = 2
 
-[node name="Label" type="Label" parent="VBoxContainer/Resolution"]
+[node name="Label" type="Label" parent="VBoxContainer/Resolution" unique_id=77879242]
 custom_minimum_size = Vector2(150, 0)
 layout_mode = 2
 text = "Resolution"
 
-[node name="ResOptions" type="OptionButton" parent="VBoxContainer/Resolution"]
+[node name="ResOptions" type="OptionButton" parent="VBoxContainer/Resolution" unique_id=217148799]
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 3
@@ -83,64 +83,64 @@ popup/item_1/id = 1
 popup/item_2/text = "1280x720"
 popup/item_2/id = 2
 
-[node name="Fullscreen" type="HBoxContainer" parent="VBoxContainer"]
+[node name="Fullscreen" type="HBoxContainer" parent="VBoxContainer" unique_id=2101837061]
 layout_mode = 2
 
-[node name="Label" type="Label" parent="VBoxContainer/Fullscreen"]
+[node name="Label" type="Label" parent="VBoxContainer/Fullscreen" unique_id=2049087280]
 custom_minimum_size = Vector2(150, 0)
 layout_mode = 2
 text = "Fullscreen"
 
-[node name="FullscreenButton" type="CheckButton" parent="VBoxContainer/Fullscreen"]
+[node name="FullscreenButton" type="CheckButton" parent="VBoxContainer/Fullscreen" unique_id=292183474]
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 2
 
-[node name="VSync" type="HBoxContainer" parent="VBoxContainer"]
+[node name="VSync" type="HBoxContainer" parent="VBoxContainer" unique_id=781701273]
 layout_mode = 2
 
-[node name="Label" type="Label" parent="VBoxContainer/VSync"]
+[node name="Label" type="Label" parent="VBoxContainer/VSync" unique_id=1358963263]
 custom_minimum_size = Vector2(150, 0)
 layout_mode = 2
 text = "V-Sync Mode"
 
-[node name="VSyncButton" type="CheckButton" parent="VBoxContainer/VSync"]
+[node name="VSyncButton" type="CheckButton" parent="VBoxContainer/VSync" unique_id=962415855]
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 2
 
-[node name="CameraShake" type="HBoxContainer" parent="VBoxContainer"]
+[node name="CameraShake" type="HBoxContainer" parent="VBoxContainer" unique_id=1316724910]
 layout_mode = 2
 
-[node name="Label" type="Label" parent="VBoxContainer/CameraShake"]
+[node name="Label" type="Label" parent="VBoxContainer/CameraShake" unique_id=1354962575]
 custom_minimum_size = Vector2(150, 0)
 layout_mode = 2
 text = "Camera Shake"
 
-[node name="CameraShakeButton" type="CheckButton" parent="VBoxContainer/CameraShake"]
+[node name="CameraShakeButton" type="CheckButton" parent="VBoxContainer/CameraShake" unique_id=216188453]
 unique_name_in_owner = true
 layout_mode = 2
 
-[node name="Headbob" type="HBoxContainer" parent="VBoxContainer"]
+[node name="Headbob" type="HBoxContainer" parent="VBoxContainer" unique_id=1132995321]
 layout_mode = 2
 
-[node name="Label" type="Label" parent="VBoxContainer/Headbob"]
+[node name="Label" type="Label" parent="VBoxContainer/Headbob" unique_id=1525719908]
 custom_minimum_size = Vector2(150, 0)
 layout_mode = 2
 text = "Headbob"
 
-[node name="HeadbobButton" type="CheckButton" parent="VBoxContainer/Headbob"]
+[node name="HeadbobButton" type="CheckButton" parent="VBoxContainer/Headbob" unique_id=682670032]
 unique_name_in_owner = true
 layout_mode = 2
 
-[node name="Reticle" type="HBoxContainer" parent="VBoxContainer"]
+[node name="Reticle" type="HBoxContainer" parent="VBoxContainer" unique_id=1085356268]
 layout_mode = 2
 
-[node name="Label" type="Label" parent="VBoxContainer/Reticle"]
+[node name="Label" type="Label" parent="VBoxContainer/Reticle" unique_id=813832614]
 custom_minimum_size = Vector2(150, 0)
 layout_mode = 2
 text = "Reticle"
 
-[node name="ReticleButton" type="CheckButton" parent="VBoxContainer/Reticle"]
+[node name="ReticleButton" type="CheckButton" parent="VBoxContainer/Reticle" unique_id=2014312080]
 unique_name_in_owner = true
 layout_mode = 2

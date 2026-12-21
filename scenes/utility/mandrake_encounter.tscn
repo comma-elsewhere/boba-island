@@ -1,4 +1,4 @@
-[gd_scene load_steps=7 format=3 uid="uid://dnvr6he28bx8b"]
+[gd_scene format=3 uid="uid://dnvr6he28bx8b"]
 
 [ext_resource type="Script" uid="uid://bneo2ejsqm2jm" path="res://scripts/minigame/mandrake_encounter.gd" id="1_w0cl6"]
 [ext_resource type="PackedScene" uid="uid://4qoviebs8pn6" path="res://scenes/prefab/gui_interface/postcard_viewer.tscn" id="2_yl048"]
@@ -11,12 +11,12 @@ bg_color = Color(1, 1, 1, 1)
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_w0cl6"]
 bg_color = Color(1, 0, 0, 1)
 
-[node name="MandrakeEncounter" type="CanvasLayer"]
+[node name="MandrakeEncounter" type="CanvasLayer" unique_id=1430421071]
 process_mode = 3
 layer = 4
 script = ExtResource("1_w0cl6")
 
-[node name="Panel" type="PanelContainer" parent="."]
+[node name="Panel" type="PanelContainer" parent="." unique_id=1312684489]
 unique_name_in_owner = true
 anchors_preset = 8
 anchor_left = 0.5
@@ -30,7 +30,7 @@ offset_bottom = 278.5
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="MarginContainer" type="MarginContainer" parent="Panel"]
+[node name="MarginContainer" type="MarginContainer" parent="Panel" unique_id=732744087]
 layout_mode = 2
 size_flags_horizontal = 4
 theme_override_constants/margin_left = 25
@@ -38,27 +38,27 @@ theme_override_constants/margin_top = 20
 theme_override_constants/margin_right = 25
 theme_override_constants/margin_bottom = 20
 
-[node name="VBoxContainer" type="VBoxContainer" parent="Panel/MarginContainer"]
+[node name="VBoxContainer" type="VBoxContainer" parent="Panel/MarginContainer" unique_id=883754987]
 layout_mode = 2
 size_flags_vertical = 4
 theme_override_constants/separation = 20
 
-[node name="PanelContainer" type="PanelContainer" parent="Panel/MarginContainer/VBoxContainer"]
+[node name="PanelContainer" type="PanelContainer" parent="Panel/MarginContainer/VBoxContainer" unique_id=1038072152]
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 6
 
-[node name="PostcardViewer" parent="Panel/MarginContainer/VBoxContainer/PanelContainer" instance=ExtResource("2_yl048")]
+[node name="PostcardViewer" parent="Panel/MarginContainer/VBoxContainer/PanelContainer" unique_id=1838552373 instance=ExtResource("2_yl048")]
 custom_minimum_size = Vector2(472, 315)
 layout_mode = 2
 stretch = true
 
-[node name="ToggleContainer" type="PanelContainer" parent="Panel/MarginContainer/VBoxContainer"]
+[node name="ToggleContainer" type="PanelContainer" parent="Panel/MarginContainer/VBoxContainer" unique_id=1967633105]
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 2
 
-[node name="MarginContainer" type="MarginContainer" parent="Panel/MarginContainer/VBoxContainer/ToggleContainer"]
+[node name="MarginContainer" type="MarginContainer" parent="Panel/MarginContainer/VBoxContainer/ToggleContainer" unique_id=1188486310]
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 4
@@ -67,32 +67,32 @@ theme_override_constants/margin_top = 30
 theme_override_constants/margin_right = 50
 theme_override_constants/margin_bottom = 30
 
-[node name="HBoxContainer" type="HBoxContainer" parent="Panel/MarginContainer/VBoxContainer/ToggleContainer/MarginContainer"]
+[node name="HBoxContainer" type="HBoxContainer" parent="Panel/MarginContainer/VBoxContainer/ToggleContainer/MarginContainer" unique_id=1634128295]
 custom_minimum_size = Vector2(400, 0)
 layout_mode = 2
 size_flags_horizontal = 4
 theme_override_constants/separation = 40
 
-[node name="VBoxContainer" type="VBoxContainer" parent="Panel/MarginContainer/VBoxContainer/ToggleContainer/MarginContainer/HBoxContainer"]
+[node name="VBoxContainer" type="VBoxContainer" parent="Panel/MarginContainer/VBoxContainer/ToggleContainer/MarginContainer/HBoxContainer" unique_id=773721678]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 4
 theme_override_constants/separation = 50
 
-[node name="RedChrome" type="HSlider" parent="Panel/MarginContainer/VBoxContainer/ToggleContainer/MarginContainer/HBoxContainer/VBoxContainer"]
+[node name="RedChrome" type="HSlider" parent="Panel/MarginContainer/VBoxContainer/ToggleContainer/MarginContainer/HBoxContainer/VBoxContainer" unique_id=1265677696]
 unique_name_in_owner = true
 layout_mode = 2
 
-[node name="BlueChrome" type="HSlider" parent="Panel/MarginContainer/VBoxContainer/ToggleContainer/MarginContainer/HBoxContainer/VBoxContainer"]
+[node name="BlueChrome" type="HSlider" parent="Panel/MarginContainer/VBoxContainer/ToggleContainer/MarginContainer/HBoxContainer/VBoxContainer" unique_id=1023680272]
 unique_name_in_owner = true
 layout_mode = 2
 
-[node name="BlurSlider" type="VSlider" parent="Panel/MarginContainer/VBoxContainer/ToggleContainer/MarginContainer/HBoxContainer"]
+[node name="BlurSlider" type="VSlider" parent="Panel/MarginContainer/VBoxContainer/ToggleContainer/MarginContainer/HBoxContainer" unique_id=1613122719]
 unique_name_in_owner = true
 layout_mode = 2
 step = 0.001
 
-[node name="TimerBar" type="ProgressBar" parent="Panel/MarginContainer/VBoxContainer"]
+[node name="TimerBar" type="ProgressBar" parent="Panel/MarginContainer/VBoxContainer" unique_id=1343331898]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(500, 20)
 layout_mode = 2
@@ -102,12 +102,12 @@ theme_override_styles/fill = SubResource("StyleBoxFlat_w0cl6")
 max_value = 20.0
 show_percentage = false
 
-[node name="CountdownTimer" type="Timer" parent="."]
+[node name="CountdownTimer" type="Timer" parent="." unique_id=1524796770]
 unique_name_in_owner = true
 process_callback = 0
 one_shot = true
 
-[node name="Shader" type="ColorRect" parent="."]
+[node name="Shader" type="ColorRect" parent="." unique_id=1826710856]
 unique_name_in_owner = true
 material = ExtResource("3_w0cl6")
 anchors_preset = 15
@@ -117,7 +117,7 @@ grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
 
-[node name="Music" type="AudioStreamPlayer" parent="."]
+[node name="Music" type="AudioStreamPlayer" parent="." unique_id=86076828]
 stream = ExtResource("4_03ocv")
 autoplay = true
 parameters/looping = true

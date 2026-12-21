@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="Crop" load_steps=11 format=3 uid="uid://d30x8ug78gwmc"]
+[gd_resource type="Resource" script_class="Crop" format=3 uid="uid://d30x8ug78gwmc"]
 
 [ext_resource type="PackedScene" uid="uid://bmbki50dhrcij" path="res://scenes/prefab/crops/cassava_1.tscn" id="1_i1xqv"]
 [ext_resource type="Script" uid="uid://c0v8vbpbe4egw" path="res://scripts/resource/items_and_recipes/crop.gd" id="1_yxbix"]

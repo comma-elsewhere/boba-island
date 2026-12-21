@@ -1,9 +1,9 @@
-[gd_scene load_steps=2 format=3 uid="uid://m0bwq4uvvt0i"]
+[gd_scene format=3 uid="uid://m0bwq4uvvt0i"]
 
 [ext_resource type="ArrayMesh" uid="uid://bhuajp0rg8iww" path="res://resources/meshes/cassava_harvest.res" id="1_7xrhw"]
 
-[node name="Taro" type="Node3D"]
+[node name="Taro" type="Node3D" unique_id=1969413074]
 
-[node name="CassavaHarvest" type="MeshInstance3D" parent="."]
+[node name="CassavaHarvest" type="MeshInstance3D" parent="." unique_id=132602379]
 transform = Transform3D(0.5, 0, 0, 0, 0.5, 0, 0, 0, 0.5, 0, -0.1, 0)
 mesh = ExtResource("1_7xrhw")

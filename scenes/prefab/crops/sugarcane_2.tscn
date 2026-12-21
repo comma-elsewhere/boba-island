@@ -1,9 +1,9 @@
-[gd_scene load_steps=2 format=3 uid="uid://xomro4og7yfo"]
+[gd_scene format=3 uid="uid://xomro4og7yfo"]
 
 [ext_resource type="ArrayMesh" uid="uid://dpors6fqfh11f" path="res://resources/meshes/sugarcane_sprout.res" id="1_6535r"]
 
-[node name="Sugarcane1" type="Node3D"]
+[node name="Sugarcane1" type="Node3D" unique_id=728795879]
 
-[node name="SugarcaneSprout" type="MeshInstance3D" parent="."]
+[node name="SugarcaneSprout" type="MeshInstance3D" parent="." unique_id=911975525]
 transform = Transform3D(0.25, 0, 0, 0, 0.25, 0, 0, 0, 0.25, 0, -0.75, 0)
 mesh = ExtResource("1_6535r")

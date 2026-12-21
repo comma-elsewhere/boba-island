@@ -1,9 +1,9 @@
-[gd_scene load_steps=2 format=3 uid="uid://r0oudy7qc7q2"]
+[gd_scene format=3 uid="uid://r0oudy7qc7q2"]
 
 [ext_resource type="ArrayMesh" uid="uid://c3mgsy3ho706c" path="res://resources/meshes/sugarcane_harvest.res" id="1_v75aq"]
 
-[node name="Sugarcane1" type="Node3D"]
+[node name="Sugarcane1" type="Node3D" unique_id=445314870]
 
-[node name="SugarcaneHarvest" type="MeshInstance3D" parent="."]
+[node name="SugarcaneHarvest" type="MeshInstance3D" parent="." unique_id=35222199]
 transform = Transform3D(0.25, 0, 0, 0, 0.25, 0, 0, 0, 0.25, 0, -0.75, 0)
 mesh = ExtResource("1_v75aq")

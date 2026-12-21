@@ -1,4 +1,4 @@
-[gd_scene load_steps=8 format=3 uid="uid://dt6sa2mc42xi0"]
+[gd_scene format=3 uid="uid://dt6sa2mc42xi0"]
 
 [ext_resource type="Texture2D" uid="uid://pj0fllbjie1m" path="res://assets/icons/MerakiOmada.png" id="1_8kds6"]
 [ext_resource type="Script" uid="uid://b63cd8r73udqj" path="res://scripts/utility/boot_screen.gd" id="1_hmj8t"]
@@ -105,7 +105,7 @@ _data = {
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_8kds6"]
 
-[node name="BootScreen" type="Control"]
+[node name="BootScreen" type="Control" unique_id=2007449403]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -114,7 +114,7 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_hmj8t")
 
-[node name="Background" type="ColorRect" parent="."]
+[node name="Background" type="ColorRect" parent="." unique_id=1167417149]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -123,7 +123,7 @@ grow_horizontal = 2
 grow_vertical = 2
 color = Color(0, 0, 0, 1)
 
-[node name="Logo" type="TextureRect" parent="Background"]
+[node name="Logo" type="TextureRect" parent="Background" unique_id=1057036610]
 visible = false
 self_modulate = Color(1, 1, 1, 0)
 layout_mode = 1
@@ -140,13 +140,11 @@ grow_horizontal = 2
 grow_vertical = 2
 texture = ExtResource("1_8kds6")
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="Background"]
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Background" unique_id=1913856815]
 unique_name_in_owner = true
-libraries = {
-&"": SubResource("AnimationLibrary_5o28x")
-}
+libraries/ = SubResource("AnimationLibrary_5o28x")
 
-[node name="GameSettings" type="VBoxContainer" parent="."]
+[node name="GameSettings" type="VBoxContainer" parent="." unique_id=902389314]
 unique_name_in_owner = true
 layout_mode = 1
 anchors_preset = 8
@@ -162,7 +160,7 @@ grow_horizontal = 2
 grow_vertical = 2
 theme_override_constants/separation = 50
 
-[node name="Label" type="Label" parent="GameSettings"]
+[node name="Label" type="Label" parent="GameSettings" unique_id=1438608735]
 layout_mode = 2
 text = "Select your play style.
 This cannot be changed later.
@@ -171,15 +169,15 @@ This cannot be changed later.
 if a mode is not selected)"
 horizontal_alignment = 1
 
-[node name="Difficulty" type="VBoxContainer" parent="GameSettings"]
+[node name="Difficulty" type="VBoxContainer" parent="GameSettings" unique_id=636650737]
 layout_mode = 2
 
-[node name="Static" type="Label" parent="GameSettings/Difficulty"]
+[node name="Static" type="Label" parent="GameSettings/Difficulty" unique_id=339354873]
 layout_mode = 2
 theme_override_font_sizes/font_size = 32
 text = "Game Mode"
 
-[node name="DiificultyList" type="ItemList" parent="GameSettings/Difficulty"]
+[node name="DiificultyList" type="ItemList" parent="GameSettings/Difficulty" unique_id=863323020]
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_font_sizes/font_size = 24
@@ -194,16 +192,16 @@ item_0/text = "More Money"
 item_1/text = "Balanced"
 item_2/text = "More Problems"
 
-[node name="Tutorial" type="HBoxContainer" parent="GameSettings"]
+[node name="Tutorial" type="HBoxContainer" parent="GameSettings" unique_id=779635967]
 layout_mode = 2
 theme_override_constants/separation = 40
 
-[node name="Label" type="Label" parent="GameSettings/Tutorial"]
+[node name="Label" type="Label" parent="GameSettings/Tutorial" unique_id=1800395591]
 layout_mode = 2
 size_flags_horizontal = 2
 text = "Start with Tutorial"
 
-[node name="TutorialEnabledButton" type="CheckBox" parent="GameSettings/Tutorial"]
+[node name="TutorialEnabledButton" type="CheckBox" parent="GameSettings/Tutorial" unique_id=1053290105]
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 2
@@ -214,7 +212,7 @@ theme_override_styles/hover = SubResource("StyleBoxFlat_hmj8t")
 icon_alignment = 1
 expand_icon = true
 
-[node name="DoneButton" type="Button" parent="GameSettings"]
+[node name="DoneButton" type="Button" parent="GameSettings" unique_id=1792396662]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(75, 40)
 layout_mode = 2

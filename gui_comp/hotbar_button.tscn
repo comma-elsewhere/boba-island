@@ -1,10 +1,10 @@
-[gd_scene load_steps=3 format=3 uid="uid://bu80w58c6dpkl"]
+[gd_scene format=3 uid="uid://bu80w58c6dpkl"]
 
 [ext_resource type="Script" uid="uid://bmevyjch40wx1" path="res://gui_comp/script/hotbar_button.gd" id="1_uscnm"]
 
 [sub_resource type="Shortcut" id="Shortcut_aspxw"]
 
-[node name="HotbarButton" type="TextureButton"]
+[node name="HotbarButton" type="TextureButton" unique_id=969919948]
 custom_minimum_size = Vector2(150, 150)
 shortcut = SubResource("Shortcut_aspxw")
 ignore_texture_size = true

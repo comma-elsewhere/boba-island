@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="RecipeUpgradeGroup" load_steps=9 format=3 uid="uid://ddne8iogyrhns"]
+[gd_resource type="Resource" script_class="RecipeUpgradeGroup" format=3 uid="uid://ddne8iogyrhns"]
 
 [ext_resource type="Script" uid="uid://dan11yi86ysne" path="res://scripts/resource/items_and_recipes/recipe_upgrade.gd" id="1_vyxib"]
 [ext_resource type="Script" uid="uid://7gyba1jv1uqa" path="res://scripts/resource/items_and_recipes/recipe.gd" id="2_5ry0f"]

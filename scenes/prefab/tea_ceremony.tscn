@@ -1,4 +1,4 @@
-[gd_scene load_steps=39 format=3 uid="uid://dre3kgeqhjprj"]
+[gd_scene format=3 uid="uid://dre3kgeqhjprj"]
 
 [ext_resource type="Script" uid="uid://csjccrhj5wnx7" path="res://addons/phantom_camera/scripts/phantom_camera/phantom_camera_3d.gd" id="1_klhyc"]
 [ext_resource type="Script" uid="uid://byt25khsg8eat" path="res://scripts/manager/tea_ceremony.gd" id="1_s5ry1"]
@@ -18,7 +18,7 @@
 [ext_resource type="ArrayMesh" uid="uid://d38j1mfkw3s84" path="res://resources/meshes/teapot_lid.res" id="12_41mnx"]
 [ext_resource type="Script" uid="uid://b5foyo8m2tjta" path="res://ai/state_machine/can_brew_state.gd" id="12_t23s3"]
 [ext_resource type="Script" uid="uid://1ks533x46ali" path="res://ai/state_machine/tea_state.gd" id="13_fenig"]
-[ext_resource type="ArrayMesh" uid="uid://ddnrt1g6ybjxj" path="res://resources/meshes/teapot_pot.res" id="13_sd7o3"]
+[ext_resource type="ArrayMesh" uid="uid://b0ss2026xhsng" path="res://resources/meshes/teapot_pot.res" id="13_sd7o3"]
 [ext_resource type="Script" uid="uid://c68vuhidt8dj" path="res://ai/state_machine/brewing_state.gd" id="14_fenig"]
 [ext_resource type="AudioStream" uid="uid://0urjxs7j6rik" path="res://assets/sound effects/WaterPour.ogg" id="15_t23s3"]
 [ext_resource type="AudioStream" uid="uid://b6tgn2ywmh4ld" path="res://assets/sound effects/ChinawareBeat.ogg" id="16_fenig"]
@@ -396,11 +396,11 @@ bg_color = Color(1, 0.2788584, 0.16067943, 1)
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_s5ry1"]
 bg_color = Color(1.0569379, 0.4369558, 0.32949224, 1)
 
-[node name="TeaCeremony" type="Node3D" groups=["GUI_Event"]]
+[node name="TeaCeremony" type="Node3D" unique_id=1924187652 groups=["GUI_Event"]]
 script = ExtResource("1_s5ry1")
 tea_base = ExtResource("2_onml7")
 
-[node name="PhantomCamera3D" type="Node3D" parent="." node_paths=PackedStringArray("look_at_target")]
+[node name="PhantomCamera3D" type="Node3D" parent="." unique_id=5545044 node_paths=PackedStringArray("look_at_target")]
 transform = Transform3D(0.9999998, 0, 0, 0, 0.35112333, 0.9363287, 0, -0.9363287, 0.35112333, 0, 2, 0.75)
 script = ExtResource("1_klhyc")
 look_at_mode = 2
@@ -408,112 +408,110 @@ look_at_target = NodePath("../TeaSet")
 tween_resource = SubResource("Resource_oapsv")
 metadata/_custom_type_script = "uid://csjccrhj5wnx7"
 
-[node name="TeaSet" type="Node3D" parent="."]
+[node name="TeaSet" type="Node3D" parent="." unique_id=733591039]
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="TeaSet"]
+[node name="AnimationPlayer" type="AnimationPlayer" parent="TeaSet" unique_id=2117720800]
 unique_name_in_owner = true
-libraries = {
-&"": SubResource("AnimationLibrary_hrorc")
-}
+libraries/ = SubResource("AnimationLibrary_hrorc")
 
-[node name="TeaLeavesParticles" type="GPUParticles3D" parent="TeaSet"]
+[node name="TeaLeavesParticles" type="GPUParticles3D" parent="TeaSet" unique_id=923656180]
 unique_name_in_owner = true
 visible = false
 emitting = false
 
-[node name="GaiwanSaucer" type="MeshInstance3D" parent="TeaSet"]
+[node name="GaiwanSaucer" type="MeshInstance3D" parent="TeaSet" unique_id=2124196035]
 transform = Transform3D(0.5, 0, 0, 0, 0.5, 0, 0, 0, 0.5, -0.3, -0.02, -0.3)
 mesh = ExtResource("4_a44tk")
 
-[node name="GaiwanBowl" type="MeshInstance3D" parent="TeaSet"]
+[node name="GaiwanBowl" type="MeshInstance3D" parent="TeaSet" unique_id=1803789956]
 unique_name_in_owner = true
 transform = Transform3D(0.5, 0, 0, 0, 0.4999999, 0, 0, 0, 0.4999999, -0.3, -0.3, -0.3)
 mesh = ExtResource("5_mmnsu")
 script = ExtResource("6_mmnsu")
 
-[node name="GaiwanLid" type="MeshInstance3D" parent="TeaSet"]
-transform = Transform3D(0.495134, 0.06958648, 4.897948e-10, -0.06954417, 0.49483183, 0.017449746, 0.0024285354, -0.01727991, 0.49969533, 0.1, -0.90000004, -0.7)
+[node name="GaiwanLid" type="MeshInstance3D" parent="TeaSet" unique_id=309154189]
+transform = Transform3D(0.495134, 0.06958648, 4.897948e-10, -0.06954417, 0.4948318, 0.017449746, 0.0024285354, -0.01727991, 0.49969533, 0.1, -0.90000004, -0.7)
 mesh = ExtResource("6_ke5ej")
 
-[node name="TeapotLid" type="MeshInstance3D" parent="TeaSet"]
+[node name="TeapotLid" type="MeshInstance3D" parent="TeaSet" unique_id=1067785318]
 unique_name_in_owner = true
 transform = Transform3D(0.39999998, 0, -2.2351742e-08, 0, 0.39999998, 0, 2.2351742e-08, 0, 0.39999998, 1.4, -0.6, -0.4000001)
 visible = false
 mesh = ExtResource("12_41mnx")
 skeleton = NodePath("../..")
 
-[node name="TeapotPot" type="MeshInstance3D" parent="TeaSet"]
+[node name="TeapotPot" type="MeshInstance3D" parent="TeaSet" unique_id=305565700]
 unique_name_in_owner = true
 transform = Transform3D(0.39999995, 0, -2.2351742e-08, 0, 0.39999995, 0, 2.235174e-08, 0, 0.39999998, 1.4, -0.15, -0.4)
 mesh = ExtResource("13_sd7o3")
 skeleton = NodePath("../..")
 script = SubResource("GDScript_hsp8v")
 
-[node name="TeaglassTea" type="MeshInstance3D" parent="TeaSet"]
+[node name="TeaglassTea" type="MeshInstance3D" parent="TeaSet" unique_id=1432237101]
 unique_name_in_owner = true
 transform = Transform3D(0.6495192, 0, 0.37500012, 0, 0.7500002, 0, -0.37500012, 0, 0.6495192, 0, 0.30080464, 0.8)
 mesh = ExtResource("11_sd7o3")
 skeleton = NodePath("../..")
 script = SubResource("GDScript_sd7o3")
 
-[node name="TeaglassGlass" type="MeshInstance3D" parent="TeaSet"]
+[node name="TeaglassGlass" type="MeshInstance3D" parent="TeaSet" unique_id=1365574317]
 transform = Transform3D(0.649519, 0, 0.375, 0, 0.75, 0, -0.375, 0, 0.649519, 0, 0.42580464, 0.8)
 mesh = ExtResource("11_41mnx")
 skeleton = NodePath("../..")
 
-[node name="RaycastCollisionBody" type="StaticBody3D" parent="."]
+[node name="RaycastCollisionBody" type="StaticBody3D" parent="." unique_id=1443134251]
 collision_layer = 9
 collision_mask = 9
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="RaycastCollisionBody"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="RaycastCollisionBody" unique_id=423820472]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.7, 0, -0.1)
 shape = SubResource("SphereShape3D_x74xb")
 
-[node name="LimboHSM" type="LimboHSM" parent="."]
+[node name="LimboHSM" type="LimboHSM" parent="." unique_id=710483220]
 blackboard_plan = SubResource("BlackboardPlan_onml7")
 
-[node name="SelectState" type="LimboState" parent="LimboHSM"]
+[node name="SelectState" type="LimboState" parent="LimboHSM" unique_id=447821057]
 script = ExtResource("9_xwmcu")
 
-[node name="BoilState" type="LimboState" parent="LimboHSM"]
+[node name="BoilState" type="LimboState" parent="LimboHSM" unique_id=192120311]
 script = ExtResource("10_hrorc")
 
-[node name="WaterState" type="LimboState" parent="LimboHSM"]
+[node name="WaterState" type="LimboState" parent="LimboHSM" unique_id=287724864]
 script = ExtResource("11_mrrbr")
 
-[node name="CanBrewState" type="LimboState" parent="LimboHSM"]
+[node name="CanBrewState" type="LimboState" parent="LimboHSM" unique_id=515926994]
 script = ExtResource("12_t23s3")
 
-[node name="BrewingState" type="LimboState" parent="LimboHSM"]
+[node name="BrewingState" type="LimboState" parent="LimboHSM" unique_id=940726960]
 script = ExtResource("14_fenig")
 
-[node name="TeaState" type="LimboState" parent="LimboHSM"]
+[node name="TeaState" type="LimboState" parent="LimboHSM" unique_id=1273477277]
 script = ExtResource("13_fenig")
 
-[node name="PositionalAudio" type="Node3D" parent="."]
+[node name="PositionalAudio" type="Node3D" parent="." unique_id=337236310]
 
-[node name="PourWaterSound" type="AudioStreamPlayer3D" parent="PositionalAudio"]
+[node name="PourWaterSound" type="AudioStreamPlayer3D" parent="PositionalAudio" unique_id=1554594460]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.3, 0.39999998, -0.3)
 stream = ExtResource("15_t23s3")
 
-[node name="ClinkingSound" type="AudioStreamPlayer3D" parent="PositionalAudio"]
+[node name="ClinkingSound" type="AudioStreamPlayer3D" parent="PositionalAudio" unique_id=292043256]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.3, 0.7, -0.3)
 stream = ExtResource("16_fenig")
 volume_db = -15.0
 max_db = -8.0
 
-[node name="PourTeaSound" type="AudioStreamPlayer3D" parent="PositionalAudio"]
+[node name="PourTeaSound" type="AudioStreamPlayer3D" parent="PositionalAudio" unique_id=582789955]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.3, 0.25, 0.5)
 stream = ExtResource("15_t23s3")
 
-[node name="BrewTimer" type="Timer" parent="."]
+[node name="BrewTimer" type="Timer" parent="." unique_id=265926379]
 unique_name_in_owner = true
 one_shot = true
 
-[node name="CanvasLayer" type="CanvasLayer" parent="."]
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=551240792]
 unique_name_in_owner = true
 
-[node name="Control" type="Control" parent="CanvasLayer"]
+[node name="Control" type="Control" parent="CanvasLayer" unique_id=834493924]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -522,7 +520,7 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("21_5c0ax")
 
-[node name="HBoxContainer" type="HBoxContainer" parent="CanvasLayer/Control"]
+[node name="HBoxContainer" type="HBoxContainer" parent="CanvasLayer/Control" unique_id=2111704777]
 layout_mode = 1
 anchors_preset = 1
 anchor_left = 1.0
@@ -531,7 +529,7 @@ offset_left = -1008.0
 offset_bottom = 500.0
 grow_horizontal = 0
 
-[node name="GaiwanButton" type="Button" parent="CanvasLayer/Control/HBoxContainer"]
+[node name="GaiwanButton" type="Button" parent="CanvasLayer/Control/HBoxContainer" unique_id=1741102]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(400, 400)
 layout_mode = 2
@@ -539,7 +537,7 @@ size_flags_horizontal = 10
 size_flags_vertical = 0
 flat = true
 
-[node name="TeapotButton" type="Button" parent="CanvasLayer/Control/HBoxContainer"]
+[node name="TeapotButton" type="Button" parent="CanvasLayer/Control/HBoxContainer" unique_id=459636799]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(400, 400)
 layout_mode = 2
@@ -547,7 +545,7 @@ size_flags_horizontal = 6
 size_flags_vertical = 0
 flat = true
 
-[node name="TeaContainer" type="GridContainer" parent="CanvasLayer/Control"]
+[node name="TeaContainer" type="GridContainer" parent="CanvasLayer/Control" unique_id=966992391]
 unique_name_in_owner = true
 layout_mode = 1
 anchors_preset = 2
@@ -560,7 +558,7 @@ columns = 3
 script = ExtResource("5_fenig")
 slot_item = ExtResource("6_onml7")
 
-[node name="TeacupButton" type="Button" parent="CanvasLayer/Control"]
+[node name="TeacupButton" type="Button" parent="CanvasLayer/Control" unique_id=426912991]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(300, 300)
 layout_mode = 1
@@ -576,7 +574,7 @@ grow_horizontal = 2
 grow_vertical = 0
 flat = true
 
-[node name="ResultsDisplay" type="VBoxContainer" parent="CanvasLayer/Control"]
+[node name="ResultsDisplay" type="VBoxContainer" parent="CanvasLayer/Control" unique_id=2079860575]
 unique_name_in_owner = true
 layout_mode = 1
 anchors_preset = 3
@@ -589,76 +587,76 @@ offset_top = -40.0
 grow_horizontal = 0
 grow_vertical = 0
 
-[node name="QualityLabels" type="HBoxContainer" parent="CanvasLayer/Control/ResultsDisplay"]
+[node name="QualityLabels" type="HBoxContainer" parent="CanvasLayer/Control/ResultsDisplay" unique_id=1202548204]
 layout_mode = 2
 
-[node name="Static" type="Label" parent="CanvasLayer/Control/ResultsDisplay/QualityLabels"]
+[node name="Static" type="Label" parent="CanvasLayer/Control/ResultsDisplay/QualityLabels" unique_id=1403089674]
 custom_minimum_size = Vector2(300, 0)
 layout_mode = 2
 theme_override_font_sizes/font_size = 36
 text = "Tea Quality:"
 
-[node name="Quality" type="Label" parent="CanvasLayer/Control/ResultsDisplay/QualityLabels"]
+[node name="Quality" type="Label" parent="CanvasLayer/Control/ResultsDisplay/QualityLabels" unique_id=1639986010]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(200, 0)
 layout_mode = 2
 theme_override_font_sizes/font_size = 36
 text = "100/100"
 
-[node name="Control" type="Control" parent="CanvasLayer/Control/ResultsDisplay"]
+[node name="Control" type="Control" parent="CanvasLayer/Control/ResultsDisplay" unique_id=838129643]
 custom_minimum_size = Vector2(0, 20)
 layout_mode = 2
 
-[node name="TempLabels" type="HBoxContainer" parent="CanvasLayer/Control/ResultsDisplay"]
+[node name="TempLabels" type="HBoxContainer" parent="CanvasLayer/Control/ResultsDisplay" unique_id=1598468036]
 layout_mode = 2
 
-[node name="Static" type="Label" parent="CanvasLayer/Control/ResultsDisplay/TempLabels"]
+[node name="Static" type="Label" parent="CanvasLayer/Control/ResultsDisplay/TempLabels" unique_id=1910712751]
 custom_minimum_size = Vector2(300, 0)
 layout_mode = 2
 theme_override_font_sizes/font_size = 36
 text = "Temperature: "
 
-[node name="Temperature" type="Label" parent="CanvasLayer/Control/ResultsDisplay/TempLabels"]
+[node name="Temperature" type="Label" parent="CanvasLayer/Control/ResultsDisplay/TempLabels" unique_id=1404710317]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(200, 0)
 layout_mode = 2
 theme_override_font_sizes/font_size = 36
 text = "Great!"
 
-[node name="TimeLabels" type="HBoxContainer" parent="CanvasLayer/Control/ResultsDisplay"]
+[node name="TimeLabels" type="HBoxContainer" parent="CanvasLayer/Control/ResultsDisplay" unique_id=117572709]
 layout_mode = 2
 
-[node name="Static" type="Label" parent="CanvasLayer/Control/ResultsDisplay/TimeLabels"]
+[node name="Static" type="Label" parent="CanvasLayer/Control/ResultsDisplay/TimeLabels" unique_id=1128829363]
 custom_minimum_size = Vector2(300, 0)
 layout_mode = 2
 theme_override_font_sizes/font_size = 36
 text = "Steep Time:"
 
-[node name="Time" type="Label" parent="CanvasLayer/Control/ResultsDisplay/TimeLabels"]
+[node name="Time" type="Label" parent="CanvasLayer/Control/ResultsDisplay/TimeLabels" unique_id=155635486]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(200, 0)
 layout_mode = 2
 theme_override_font_sizes/font_size = 36
 text = "Great!"
 
-[node name="HBoxContainer" type="HBoxContainer" parent="CanvasLayer/Control/ResultsDisplay"]
+[node name="HBoxContainer" type="HBoxContainer" parent="CanvasLayer/Control/ResultsDisplay" unique_id=810631785]
 layout_mode = 2
 
-[node name="AgainButton" type="Button" parent="CanvasLayer/Control/ResultsDisplay/HBoxContainer"]
+[node name="AgainButton" type="Button" parent="CanvasLayer/Control/ResultsDisplay/HBoxContainer" unique_id=1187375438]
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 3
 theme_override_font_sizes/font_size = 32
 text = "Try Again"
 
-[node name="DoneButton" type="Button" parent="CanvasLayer/Control/ResultsDisplay/HBoxContainer"]
+[node name="DoneButton" type="Button" parent="CanvasLayer/Control/ResultsDisplay/HBoxContainer" unique_id=758012270]
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 3
 theme_override_font_sizes/font_size = 32
 text = "Finish"
 
-[node name="SilderContainer" type="VBoxContainer" parent="CanvasLayer/Control"]
+[node name="SilderContainer" type="VBoxContainer" parent="CanvasLayer/Control" unique_id=795454884]
 unique_name_in_owner = true
 layout_mode = 1
 anchors_preset = 6
@@ -673,11 +671,11 @@ grow_horizontal = 0
 grow_vertical = 2
 theme_override_constants/separation = 15
 
-[node name="Static" type="Label" parent="CanvasLayer/Control/SilderContainer"]
+[node name="Static" type="Label" parent="CanvasLayer/Control/SilderContainer" unique_id=1464727245]
 layout_mode = 2
 text = "Water Temp."
 
-[node name="HeatSlider" type="VSlider" parent="CanvasLayer/Control/SilderContainer"]
+[node name="HeatSlider" type="VSlider" parent="CanvasLayer/Control/SilderContainer" unique_id=1702260128]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(100, 400)
 layout_mode = 2
@@ -687,7 +685,7 @@ theme_override_styles/grabber_area_highlight = SubResource("StyleBoxFlat_s5ry1")
 tick_count = 12
 ticks_position = 3
 
-[node name="WetClickPlayer" type="AudioStreamPlayer" parent="CanvasLayer/Control"]
+[node name="WetClickPlayer" type="AudioStreamPlayer" parent="CanvasLayer/Control" unique_id=176224284]
 stream = ExtResource("24_a0snv")
 volume_db = -8.5
 pitch_scale = 0.85

@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="Crop" load_steps=11 format=3 uid="uid://360c740binkf"]
+[gd_resource type="Resource" script_class="Crop" format=3 uid="uid://360c740binkf"]
 
 [ext_resource type="PackedScene" uid="uid://cwv31qrkuf2r" path="res://scenes/prefab/crops/strawberry_1.tscn" id="1_6h7kv"]
 [ext_resource type="Script" uid="uid://c0v8vbpbe4egw" path="res://scripts/resource/items_and_recipes/crop.gd" id="1_p6fj8"]

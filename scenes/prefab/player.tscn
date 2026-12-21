@@ -1,4 +1,4 @@
-[gd_scene load_steps=29 format=3 uid="uid://d0b3clifjliac"]
+[gd_scene format=3 uid="uid://d0b3clifjliac"]
 
 [ext_resource type="Script" uid="uid://dnepsi6c0l41w" path="res://scripts/class/player_that_digs.gd" id="1_72ieh"]
 [ext_resource type="PackedScene" uid="uid://blhd62dvlvboc" path="res://scenes/utility/player_hud.tscn" id="2_t63vk"]
@@ -139,34 +139,32 @@ func mutant_encounter(active: bool) -> void:
 		stop()
 "
 
-[node name="Player" type="CharacterBody3D" groups=["Player"]]
+[node name="Player" type="CharacterBody3D" unique_id=732891025 groups=["Player"]]
 collision_layer = 2
 collision_mask = 19
 script = ExtResource("1_72ieh")
 plant_inside_material = ExtResource("3_emxo5")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=617754196]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
 shape = SubResource("CapsuleShape3D_22t8h")
 
-[node name="UncrouchCheck" type="ShapeCast3D" parent="."]
+[node name="UncrouchCheck" type="ShapeCast3D" parent="." unique_id=828872575]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 0)
 shape = SubResource("CapsuleShape3D_elu5t")
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1416664605]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
 visible = false
 mesh = SubResource("CapsuleMesh_7ttd6")
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
-libraries = {
-&"": SubResource("AnimationLibrary_1n4xs")
-}
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1950625074]
+libraries/ = SubResource("AnimationLibrary_1n4xs")
 
-[node name="Head" type="Node3D" parent="."]
+[node name="Head" type="Node3D" parent="." unique_id=1603433476]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 0)
 
-[node name="PhantomCamera3D" type="Node3D" parent="Head"]
+[node name="PhantomCamera3D" type="Node3D" parent="Head" unique_id=1291734343]
 transform = Transform3D(0.9999999, 0, 0, 0, 1, 0, 0, 0, 0.9999999, 0, 0, 0)
 visible = false
 script = ExtResource("3_bdjfl")
@@ -176,71 +174,71 @@ host_layers = 2
 _preview_noise = false
 metadata/_custom_type_script = "uid://csjccrhj5wnx7"
 
-[node name="Camera3D" type="Camera3D" parent="Head/PhantomCamera3D" groups=["Lighting"]]
+[node name="Camera3D" type="Camera3D" parent="Head/PhantomCamera3D" unique_id=1141394070 groups=["Lighting"]]
 unique_name_in_owner = true
 physics_interpolation_mode = 1
 script = ExtResource("3_x3577")
 
-[node name="SpringArm3D" type="SpringArm3D" parent="Head/PhantomCamera3D/Camera3D"]
+[node name="SpringArm3D" type="SpringArm3D" parent="Head/PhantomCamera3D/Camera3D" unique_id=401277099]
 transform = Transform3D(-0.99999994, 0, -8.7422784e-08, 0, 1, 0, 8.742277e-08, 0, -1.0000001, 0, 0, 0)
 collision_mask = 93
 spring_length = 2.5
 
-[node name="CSGSpawner" type="Marker3D" parent="Head/PhantomCamera3D/Camera3D/SpringArm3D"]
+[node name="CSGSpawner" type="Marker3D" parent="Head/PhantomCamera3D/Camera3D/SpringArm3D" unique_id=646402157]
 unique_name_in_owner = true
 
-[node name="GroundCheck" type="ShapeCast3D" parent="Head/PhantomCamera3D/Camera3D/SpringArm3D"]
+[node name="GroundCheck" type="ShapeCast3D" parent="Head/PhantomCamera3D/Camera3D/SpringArm3D" unique_id=1675380050]
 unique_name_in_owner = true
 shape = SubResource("SphereShape3D_urfm4")
 target_position = Vector3(0, 0, 0)
 collision_mask = 16
 
-[node name="SlicerArea" type="Area3D" parent="Head/PhantomCamera3D/Camera3D/SpringArm3D"]
+[node name="SlicerArea" type="Area3D" parent="Head/PhantomCamera3D/Camera3D/SpringArm3D" unique_id=1103188143]
 unique_name_in_owner = true
 collision_layer = 4
 collision_mask = 4
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Head/PhantomCamera3D/Camera3D/SpringArm3D/SlicerArea"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Head/PhantomCamera3D/Camera3D/SpringArm3D/SlicerArea" unique_id=624576559]
 shape = SubResource("BoxShape3D_72ieh")
 
-[node name="Slicer" type="Marker3D" parent="Head/PhantomCamera3D/Camera3D/SpringArm3D/SlicerArea"]
+[node name="Slicer" type="Marker3D" parent="Head/PhantomCamera3D/Camera3D/SpringArm3D/SlicerArea" unique_id=521171837]
 unique_name_in_owner = true
 transform = Transform3D(0.8660255, 0, 0.5000001, -0.43301275, -0.5000001, 0.7500002, 0.25000006, -0.8660255, -0.43301284, 0, 0, 0)
 rotation_order = 0
 
-[node name="HarvestSound" type="AudioStreamPlayer3D" parent="Head/PhantomCamera3D/Camera3D/SpringArm3D/SlicerArea/Slicer"]
+[node name="HarvestSound" type="AudioStreamPlayer3D" parent="Head/PhantomCamera3D/Camera3D/SpringArm3D/SlicerArea/Slicer" unique_id=399814301]
 unique_name_in_owner = true
 stream = ExtResource("6_psnur")
 volume_db = -6.0
 max_db = 0.0
 
-[node name="WaterSound" type="AudioStreamPlayer3D" parent="Head/PhantomCamera3D/Camera3D/SpringArm3D/SlicerArea/Slicer"]
+[node name="WaterSound" type="AudioStreamPlayer3D" parent="Head/PhantomCamera3D/Camera3D/SpringArm3D/SlicerArea/Slicer" unique_id=1292123899]
 unique_name_in_owner = true
 stream = ExtResource("7_psnur")
 volume_db = -9.0
 unit_size = 3.0
 max_db = -6.0
 
-[node name="PlantSound" type="AudioStreamPlayer3D" parent="Head/PhantomCamera3D/Camera3D/SpringArm3D/SlicerArea/Slicer"]
+[node name="PlantSound" type="AudioStreamPlayer3D" parent="Head/PhantomCamera3D/Camera3D/SpringArm3D/SlicerArea/Slicer" unique_id=346908922]
 unique_name_in_owner = true
 stream = ExtResource("7_l8smq")
 volume_db = -6.0
 max_db = 0.0
 pitch_scale = 0.9
 
-[node name="Pointer" type="RayCast3D" parent="Head/PhantomCamera3D/Camera3D"]
+[node name="Pointer" type="RayCast3D" parent="Head/PhantomCamera3D/Camera3D" unique_id=1413888538]
 unique_name_in_owner = true
 target_position = Vector3(0, 0, -3)
 collision_mask = 8
 hit_from_inside = true
 
-[node name="PlayerHUD" parent="Head/PhantomCamera3D/Camera3D" node_paths=PackedStringArray("view_model") instance=ExtResource("2_t63vk")]
+[node name="PlayerHUD" parent="Head/PhantomCamera3D/Camera3D" unique_id=1147378445 node_paths=PackedStringArray("view_model") instance=ExtResource("2_t63vk")]
 unique_name_in_owner = true
 process_mode = 3
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.5806595e-09, 4.4936314e-08, 5.2183168e-08)
 view_model = NodePath("../../../ViewModel")
 
-[node name="CameraShaker" type="Node3D" parent="Head/PhantomCamera3D/Camera3D" node_paths=PackedStringArray("Targets")]
+[node name="CameraShaker" type="Node3D" parent="Head/PhantomCamera3D/Camera3D" unique_id=837645851 node_paths=PackedStringArray("Targets")]
 unique_name_in_owner = true
 script = ExtResource("7_eklxm")
 custom_target = true
@@ -250,7 +248,7 @@ duration = 1.0
 shakerPreset = SubResource("Resource_l8smq")
 metadata/_custom_type_script = "uid://clls85kmjfpf5"
 
-[node name="PhantomCameraHost" type="Node" parent="Head/PhantomCamera3D/Camera3D"]
+[node name="PhantomCameraHost" type="Node" parent="Head/PhantomCamera3D/Camera3D" unique_id=225041380]
 unique_name_in_owner = true
 process_priority = 300
 process_physics_priority = 300
@@ -258,11 +256,11 @@ script = ExtResource("11_sm572")
 host_layers = 2
 metadata/_custom_type_script = "uid://bd046eokvcnu2"
 
-[node name="ViewModel" type="Marker3D" parent="Head"]
+[node name="ViewModel" type="Marker3D" parent="Head" unique_id=707659280]
 visible = false
 script = ExtResource("15_gumar")
 
-[node name="VoicesInYourHead" type="AudioStreamPlayer3D" parent="." groups=["Lighting"]]
+[node name="VoicesInYourHead" type="AudioStreamPlayer3D" parent="." unique_id=73904830 groups=["Lighting"]]
 process_mode = 3
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.3, 0.5)
 stream = ExtResource("16_2v2me")

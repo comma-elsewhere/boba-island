@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="Seed" load_steps=7 format=3 uid="uid://dmuabnm6wo2ln"]
+[gd_resource type="Resource" script_class="Seed" format=3 uid="uid://dmuabnm6wo2ln"]
 
 [ext_resource type="Resource" uid="uid://d30x8ug78gwmc" path="res://resources/game_data/crops/cassava.tres" id="1_cls4e"]
 [ext_resource type="PackedScene" uid="uid://ddadbc6h0js3d" path="res://scenes/utility/crop.tscn" id="1_mtid7"]

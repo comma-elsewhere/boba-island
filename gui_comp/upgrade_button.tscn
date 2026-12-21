@@ -1,4 +1,4 @@
-[gd_scene load_steps=6 format=3 uid="uid://62hslqp15ytv"]
+[gd_scene format=3 uid="uid://62hslqp15ytv"]
 
 [ext_resource type="Script" uid="uid://ie0lmb56yaj4" path="res://gui_comp/script/upgrade_button.gd" id="1_4d8ft"]
 
@@ -14,7 +14,7 @@ bg_color = Color(1, 0.8414744, 0.32330787, 1)
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_movtd"]
 bg_color = Color(0.71819615, 0.7847415, 0.7179429, 1)
 
-[node name="UpgradeButton" type="MenuButton"]
+[node name="UpgradeButton" type="MenuButton" unique_id=1058061580]
 custom_minimum_size = Vector2(30, 50)
 theme_override_styles/normal = SubResource("StyleBoxFlat_4d8ft")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_40co8")

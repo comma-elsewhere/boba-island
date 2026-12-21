@@ -1,26 +1,26 @@
-[gd_scene load_steps=6 format=3 uid="uid://dtvrfrsa3le8t"]
+[gd_scene format=3 uid="uid://dtvrfrsa3le8t"]
 
 [ext_resource type="Script" uid="uid://duu67xmqn1ns6" path="res://scripts/utility/3d_tea.gd" id="1_w00ke"]
-[ext_resource type="ArrayMesh" uid="uid://b31quy0b0g084" path="res://resources/meshes/cup.res" id="1_yah87"]
+[ext_resource type="ArrayMesh" uid="uid://d1lj5t0dvemyo" path="res://resources/meshes/cup.res" id="1_yah87"]
 [ext_resource type="ArrayMesh" uid="uid://bvuvjx3qvuos4" path="res://resources/meshes/boba.res" id="2_w00ke"]
-[ext_resource type="ArrayMesh" uid="uid://cs6qmlws2ogxp" path="res://resources/meshes/strawberry_tea_inside.res" id="3_yah87"]
+[ext_resource type="ArrayMesh" uid="uid://ce63207g6mn4h" path="res://resources/meshes/strawberry_tea_inside.res" id="3_yah87"]
 [ext_resource type="ArrayMesh" uid="uid://djhtrf66bqxqs" path="res://resources/meshes/strawberry_tea_lid.res" id="4_w00ke"]
 
-[node name="3dPlainTeaBoba" type="Node3D"]
+[node name="3dPlainTeaBoba" type="Node3D" unique_id=524200957]
 script = ExtResource("1_w00ke")
 
-[node name="Cup" type="MeshInstance3D" parent="."]
+[node name="Cup" type="MeshInstance3D" parent="." unique_id=1620810998]
 transform = Transform3D(0.25, 0, 0, 0, 0.25, 0, 0, 0, 0.25, 0, -0.3, -0.02)
 mesh = ExtResource("1_yah87")
 
-[node name="Boba" type="MeshInstance3D" parent="."]
+[node name="Boba" type="MeshInstance3D" parent="." unique_id=1216784444]
 transform = Transform3D(0.013, 0, 0, 0, 0.013, 0, 0, 0, 0.013, -0.38747346, -0.29331204, 0.13361344)
 mesh = ExtResource("2_w00ke")
 
-[node name="StrawberryTeaInside" type="MeshInstance3D" parent="."]
+[node name="StrawberryTeaInside" type="MeshInstance3D" parent="." unique_id=539833818]
 transform = Transform3D(0.25, 0, 0, 0, 0.25, 0, 0, 0, 0.25, 0, -0.30011326, -0.02)
 mesh = ExtResource("3_yah87")
 
-[node name="StrawberryTeaLid" type="MeshInstance3D" parent="."]
+[node name="StrawberryTeaLid" type="MeshInstance3D" parent="." unique_id=885610905]
 transform = Transform3D(0.25, 0, 0, 0, 0.25, 0, 0, 0, 0.25, 0, -0.30011326, -0.02)
 mesh = ExtResource("4_w00ke")

@@ -1,4 +1,4 @@
-[gd_scene load_steps=6 format=3 uid="uid://bikohin4hj4oi"]
+[gd_scene format=3 uid="uid://bikohin4hj4oi"]
 
 [ext_resource type="Script" uid="uid://07oc15wbrsse" path="res://gui_comp/script/crafting_hud.gd" id="1_nubm1"]
 [ext_resource type="PackedScene" uid="uid://kgbgqvlrgm7l" path="res://gui_comp/slot_item.tscn" id="2_7jus8"]
@@ -9,7 +9,7 @@ bg_color = Color(0.24453196, 0.70514834, 0.3592466, 1)
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_3t70w"]
 
-[node name="CraftingHUD" type="PanelContainer"]
+[node name="CraftingHUD" type="PanelContainer" unique_id=384192967]
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
@@ -18,76 +18,76 @@ grow_vertical = 2
 script = ExtResource("1_nubm1")
 crafting_item = ExtResource("2_7jus8")
 
-[node name="MarginContainer" type="MarginContainer" parent="."]
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=409279724]
 layout_mode = 2
 theme_override_constants/margin_left = 20
 theme_override_constants/margin_top = 20
 theme_override_constants/margin_right = 20
 theme_override_constants/margin_bottom = 30
 
-[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer"]
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer" unique_id=837309602]
 layout_mode = 2
 mouse_filter = 2
 
-[node name="MachineName" type="Label" parent="MarginContainer/VBoxContainer"]
+[node name="MachineName" type="Label" parent="MarginContainer/VBoxContainer" unique_id=453359667]
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_font_sizes/font_size = 32
 text = "Crafting!"
 horizontal_alignment = 1
 
-[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/VBoxContainer"]
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/VBoxContainer" unique_id=241849971]
 layout_mode = 2
 size_flags_vertical = 3
 mouse_filter = 2
 
-[node name="Recipes" type="VBoxContainer" parent="MarginContainer/VBoxContainer/HBoxContainer"]
+[node name="Recipes" type="VBoxContainer" parent="MarginContainer/VBoxContainer/HBoxContainer" unique_id=2051233034]
 custom_minimum_size = Vector2(250, 0)
 layout_mode = 2
 mouse_filter = 2
 
-[node name="RecipeTitle" type="Label" parent="MarginContainer/VBoxContainer/HBoxContainer/Recipes"]
+[node name="RecipeTitle" type="Label" parent="MarginContainer/VBoxContainer/HBoxContainer/Recipes" unique_id=935232738]
 layout_mode = 2
 theme_override_font_sizes/font_size = 32
 text = "Recipes"
 horizontal_alignment = 1
 
-[node name="RecipeList" type="ItemList" parent="MarginContainer/VBoxContainer/HBoxContainer/Recipes"]
+[node name="RecipeList" type="ItemList" parent="MarginContainer/VBoxContainer/HBoxContainer/Recipes" unique_id=1072323778]
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_vertical = 3
 allow_reselect = true
 
-[node name="HBoxContainer" type="VBoxContainer" parent="MarginContainer/VBoxContainer/HBoxContainer"]
+[node name="HBoxContainer" type="VBoxContainer" parent="MarginContainer/VBoxContainer/HBoxContainer" unique_id=792600712]
 layout_mode = 2
 size_flags_horizontal = 3
 
-[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/VBoxContainer/HBoxContainer/HBoxContainer"]
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/VBoxContainer/HBoxContainer/HBoxContainer" unique_id=1253580023]
 layout_mode = 2
 size_flags_vertical = 3
 
-[node name="Static" type="Label" parent="MarginContainer/VBoxContainer/HBoxContainer/HBoxContainer/VBoxContainer"]
+[node name="Static" type="Label" parent="MarginContainer/VBoxContainer/HBoxContainer/HBoxContainer/VBoxContainer" unique_id=1806896177]
 layout_mode = 2
 theme_override_font_sizes/font_size = 32
 text = "Ingredients Needed"
 
-[node name="IngredientsContainer" parent="MarginContainer/VBoxContainer/HBoxContainer/HBoxContainer/VBoxContainer" instance=ExtResource("3_jmc1r")]
+[node name="IngredientsContainer" parent="MarginContainer/VBoxContainer/HBoxContainer/HBoxContainer/VBoxContainer" unique_id=2085812782 instance=ExtResource("3_jmc1r")]
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
 columns = 6
 
-[node name="VBoxContainer2" type="VBoxContainer" parent="MarginContainer/VBoxContainer/HBoxContainer/HBoxContainer"]
+[node name="VBoxContainer2" type="VBoxContainer" parent="MarginContainer/VBoxContainer/HBoxContainer/HBoxContainer" unique_id=317293815]
 layout_mode = 2
 size_flags_vertical = 3
 
-[node name="Static" type="Label" parent="MarginContainer/VBoxContainer/HBoxContainer/HBoxContainer/VBoxContainer2"]
+[node name="Static" type="Label" parent="MarginContainer/VBoxContainer/HBoxContainer/HBoxContainer/VBoxContainer2" unique_id=1436998439]
 layout_mode = 2
 theme_override_font_sizes/font_size = 32
 text = "Results"
 
-[node name="ResultsContainer" parent="MarginContainer/VBoxContainer/HBoxContainer/HBoxContainer/VBoxContainer2" instance=ExtResource("3_jmc1r")]
+[node name="ResultsContainer" parent="MarginContainer/VBoxContainer/HBoxContainer/HBoxContainer/VBoxContainer2" unique_id=758608806 instance=ExtResource("3_jmc1r")]
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 3
@@ -95,12 +95,12 @@ size_flags_vertical = 3
 mouse_filter = 2
 columns = 6
 
-[node name="BottomText" type="HBoxContainer" parent="MarginContainer/VBoxContainer/HBoxContainer/HBoxContainer"]
+[node name="BottomText" type="HBoxContainer" parent="MarginContainer/VBoxContainer/HBoxContainer/HBoxContainer" unique_id=744082469]
 layout_mode = 2
 size_flags_vertical = 3
 mouse_filter = 2
 
-[node name="CraftingButton" type="Button" parent="MarginContainer/VBoxContainer/HBoxContainer/HBoxContainer/BottomText"]
+[node name="CraftingButton" type="Button" parent="MarginContainer/VBoxContainer/HBoxContainer/HBoxContainer/BottomText" unique_id=5899633]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(200, 120)
 layout_mode = 2

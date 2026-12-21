@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="TeaBase" load_steps=14 format=3 uid="uid://b14dy0q36wheb"]
+[gd_resource type="Resource" script_class="TeaBase" format=3 uid="uid://b14dy0q36wheb"]
 
 [ext_resource type="Script" uid="uid://dghhhrcb6bayb" path="res://scripts/resource/items_and_recipes/tea_base.gd" id="1_d2hj5"]
 [ext_resource type="Script" uid="uid://bln87ln83cftx" path="res://scripts/resource/items_and_recipes/item.gd" id="2_7mumy"]

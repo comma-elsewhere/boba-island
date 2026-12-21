@@ -1,4 +1,4 @@
-[gd_scene load_steps=48 format=3 uid="uid://ddadbc6h0js3d"]
+[gd_scene format=3 uid="uid://ddadbc6h0js3d"]
 
 [ext_resource type="Script" uid="uid://n4l3njvdde37" path="res://scripts/class/world_crop.gd" id="1_palxt"]
 [ext_resource type="Texture2D" uid="uid://bfcgeiw054wjf" path="res://assets/icons/temp_water-droplet.png" id="4_veuov"]
@@ -216,26 +216,24 @@ size = Vector2(0.5, 0.5)
 height = 1.0
 radius = 1.0
 
-[node name="Crop" type="Node3D" groups=["GameEvent"]]
+[node name="Crop" type="Node3D" unique_id=564442539 groups=["GameEvent"]]
 script = ExtResource("1_palxt")
 
-[node name="BTPlayer" type="BTPlayer" parent="."]
+[node name="BTPlayer" type="BTPlayer" parent="." unique_id=1730094944]
 behavior_tree = SubResource("BehaviorTree_c3rrn")
 blackboard_plan = SubResource("BlackboardPlan_3334u")
 monitor_performance = true
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
-libraries = {
-&"": SubResource("AnimationLibrary_3esa8")
-}
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=681631505]
+libraries/ = SubResource("AnimationLibrary_3esa8")
 
-[node name="SubViewport" type="SubViewport" parent="."]
+[node name="SubViewport" type="SubViewport" parent="." unique_id=354672263]
 transparent_bg = true
 render_target_update_mode = 4
 
-[node name="CanvasLayer" type="CanvasLayer" parent="SubViewport"]
+[node name="CanvasLayer" type="CanvasLayer" parent="SubViewport" unique_id=1318497334]
 
-[node name="Control" type="Control" parent="SubViewport/CanvasLayer"]
+[node name="Control" type="Control" parent="SubViewport/CanvasLayer" unique_id=2064811506]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -245,7 +243,7 @@ grow_vertical = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
 
-[node name="WaterBar" type="TextureProgressBar" parent="SubViewport/CanvasLayer/Control"]
+[node name="WaterBar" type="TextureProgressBar" parent="SubViewport/CanvasLayer/Control" unique_id=1166889918]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(300, 350)
 layout_mode = 1
@@ -263,7 +261,7 @@ texture_under = SubResource("AtlasTexture_d7slw")
 texture_progress = SubResource("AtlasTexture_d7slw")
 tint_under = Color(0, 0, 0, 1)
 
-[node name="GrowTime" type="Label" parent="SubViewport/CanvasLayer/Control"]
+[node name="GrowTime" type="Label" parent="SubViewport/CanvasLayer/Control" unique_id=2073235805]
 unique_name_in_owner = true
 visible = false
 layout_mode = 1
@@ -281,26 +279,26 @@ text = "00:00"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="CanvasModulate" type="CanvasModulate" parent="SubViewport/CanvasLayer"]
+[node name="CanvasModulate" type="CanvasModulate" parent="SubViewport/CanvasLayer" unique_id=813109198]
 unique_name_in_owner = true
 
-[node name="WaterVisualizer" type="StaticBody3D" parent="."]
+[node name="WaterVisualizer" type="StaticBody3D" parent="." unique_id=1626619109]
 unique_name_in_owner = true
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.12141317, 0.8, 0.3)
 collision_layer = 8
 collision_mask = 8
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="WaterVisualizer"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="WaterVisualizer" unique_id=1433697776]
 shape = SubResource("SphereShape3D_3esa8")
 
-[node name="GUI_3DVisualizer" type="MeshInstance3D" parent="WaterVisualizer"]
+[node name="GUI_3DVisualizer" type="MeshInstance3D" parent="WaterVisualizer" unique_id=1363350061]
 mesh = SubResource("QuadMesh_s0l26")
 skeleton = NodePath("../..")
 
-[node name="NoPlanting" type="StaticBody3D" parent="."]
+[node name="NoPlanting" type="StaticBody3D" parent="." unique_id=247045079]
 collision_layer = 64
 collision_mask = 64
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="NoPlanting"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="NoPlanting" unique_id=1294295917]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.2977295, 0)
 shape = SubResource("CylinderShape3D_lcnsd")

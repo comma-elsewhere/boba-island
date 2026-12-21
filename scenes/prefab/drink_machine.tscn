@@ -127,22 +127,22 @@ parameters/looping = true
 [node name="drink-machine_READY_Game-Animation" parent="." unique_id=1706774575 instance=ExtResource("8_bjh2w")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.32381874, 0, 0.6557946)
 
-[node name="back left wheel turn" parent="drink-machine_READY_Game-Animation" index="0" unique_id=55722462]
+[node name="back left wheel turn" parent="drink-machine_READY_Game-Animation" index="0" unique_id=330866685]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.74330616, 5.2214293, -1.0535389)
 
-[node name="Cup_001" parent="drink-machine_READY_Game-Animation" index="2" unique_id=1182090467]
+[node name="Cup_001" parent="drink-machine_READY_Game-Animation" index="2" unique_id=2035818474]
 visible = false
 
-[node name="front right wheel turn" parent="drink-machine_READY_Game-Animation" index="3" unique_id=1614791799]
+[node name="front right wheel turn" parent="drink-machine_READY_Game-Animation" index="3" unique_id=398679809]
 transform = Transform3D(0.9994698, -0.032562613, 0, 0.032562613, 0.9994698, 0, 0, 0, 1, 0.7273901, 5.225183, -1.0568805)
 
-[node name="lower left rotation pole" parent="drink-machine_READY_Game-Animation" index="5" unique_id=929478541]
+[node name="lower left rotation pole" parent="drink-machine_READY_Game-Animation" index="5" unique_id=1376101047]
 transform = Transform3D(-0.9986946, 0.051079836, 0, -0.051079836, -0.9986946, 0, 0, 0, 1, -0.68621707, 2.176768, -1.0899509)
 
-[node name="lower right rotation pole" parent="drink-machine_READY_Game-Animation" index="6" unique_id=326742132]
+[node name="lower right rotation pole" parent="drink-machine_READY_Game-Animation" index="6" unique_id=2009246564]
 transform = Transform3D(-0.9986946, 0.051079836, 0, -0.051079836, -0.9986946, 0, 0, 0, 1, 0.7273901, 2.176768, -1.0955949)
 
-[node name="top " parent="drink-machine_READY_Game-Animation" index="15" unique_id=1128769694]
+[node name="top " parent="drink-machine_READY_Game-Animation" index="15" unique_id=899923221]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
 visible = false
 
